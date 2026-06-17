@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+coverage
+.env
+.env.*
+
+frontend-tdd-approach.md
+backend-tdd-approach.md
+basic-architecture-and-decisions.md
